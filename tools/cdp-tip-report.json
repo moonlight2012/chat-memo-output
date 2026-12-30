@@ -1,0 +1,39 @@
+{
+  "errors": [],
+  "tip": {
+    "fold": {
+      "shown": "block",
+      "text": "折叠全部回答⌘⇧C",
+      "cls": "tip show"
+    },
+    "toc": {
+      "text": "隐藏消息目录"
+    },
+    "rail": {
+      "text": "统计",
+      "side": "right",
+      "left": 66
+    }
+  },
+  "listCollapsed": {
+    "collapsed": true,
+    "tip": "显示会话列表",
+    "on": false
+  },
+  "tocCollapsed": {
+    "hidden": true,
+    "tip": "显示消息目录"
+  },
+  "foldState": {
+    "on": true,
+    "tip": "展开全部回答",
+    "paths": 3,
+    "fills": [
+      "none",
+      "none",
+      "none"
+    ],
+    "bg": "rgb(253, 244, 227)",
+    "color": "rgb(201, 144, 42)"
+  }
+}

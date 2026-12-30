@@ -1,0 +1,108 @@
+{
+  "port": 9594,
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "exceptions": [],
+  "logErrors": [],
+  "stderr": "\nDevTools listening on ws://127.0.0.1:9594/devtools/browser/f415d7ff-4d01-45db-923e-e73744d9c84d\n",
+  "exitCode": null,
+  "listReady": true,
+  "steps": [
+    {
+      "meWhoCount": 0,
+      "meCount": 34,
+      "aiWhoCount": 567,
+      "aiLabelSample": "WorkBuddy",
+      "canScroll": 100453,
+      "btnVisible": true,
+      "btnTip": "去底部",
+      "mode": "down",
+      "version": ""
+    }
+  ],
+  "topTip": {
+    "display": "block",
+    "text": "去底部",
+    "opacity": "1"
+  },
+  "afterDown": {
+    "scrollTop": 100453,
+    "maxTop": 100453,
+    "tip": "回到顶部",
+    "mode": "up"
+  },
+  "bottomTip": {
+    "display": "block",
+    "text": "回到顶部"
+  },
+  "afterUp": {
+    "scrollTop": 0,
+    "tip": "去底部",
+    "mode": "down"
+  },
+  "rail": {
+    "railWidth": 88,
+    "buttons": [
+      {
+        "label": "记录",
+        "h": 58,
+        "iconVisible": true,
+        "labelFits": true,
+        "tip": "记录"
+      },
+      {
+        "label": "收藏",
+        "h": 58,
+        "iconVisible": true,
+        "labelFits": true,
+        "tip": "收藏"
+      },
+      {
+        "label": "导出中心",
+        "h": 58,
+        "iconVisible": true,
+        "labelFits": true,
+        "tip": "导出中心与历史"
+      },
+      {
+        "label": "统计",
+        "h": 58,
+        "iconVisible": true,
+        "labelFits": true,
+        "tip": "统计看板"
+      },
+      {
+        "label": "外观",
+        "h": 58,
+        "iconVisible": true,
+        "labelFits": true,
+        "tip": "外观：浅色"
+      },
+      {
+        "label": "设置",
+        "h": 58,
+        "iconVisible": true,
+        "labelFits": true,
+        "tip": "设置"
+      }
+    ]
+  },
+  "starredActive": true,
+  "recordsBack": true,
+  "darkTheme": {
+    "theme": "dark",
+    "tip": "外观：深色",
+    "label": "外观",
+    "sunShown": "none",
+    "moonShown": "block"
+  },
+  "lightTheme": {
+    "theme": "light",
+    "label": "外观"
+  },
+  "railTip": {
+    "text": "导出中心与历史",
+    "side": "right",
+    "display": "block"
+  }
+}

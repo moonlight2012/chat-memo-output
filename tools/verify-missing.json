@@ -1,0 +1,14 @@
+{
+  "probe": {
+    "stateCardDisplay": "block",
+    "scTitle": "未找到 Chat Memo 资料库",
+    "scSub": "请先启动一次 Chat Memo 桌面端并登录，然后回到这里点「重新检测」。",
+    "scPath": "/tmp/cm-empty-home/.chatmemo",
+    "listDisplay": "none",
+    "syncChipClass": "sync-chip error",
+    "syncText": "未找到资料库",
+    "syncTitle": "资料库位置：/tmp/cm-empty-home/.chatmemo\n会话 0 个 / 消息 0 条\n同步方式：5 秒轮询\n上次检查：2026-12-25 06:48:37\n上次变化：2026-12-25 06:48:32\n点击可立即重新读取资料库",
+    "themeAttr": "light"
+  },
+  "shot": "app-ui-missing.png"
+}

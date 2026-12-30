@@ -1,0 +1,42 @@
+# ---- 依赖 ----
+node_modules/
+
+# ---- 构建产物（体积大、可复现）----
+dist/
+release-210/
+release-220/
+*.app
+
+# ---- WorkBuddy 本地元数据 ----
+.workbuddy/
+
+# ---- 日志 ----
+*.log
+
+# ---- 本地验证截图：含真实会话标题与正文，公开仓库一律不提交 ----
+# （这些是本机真实 Chat Memo 资料库的运行截图，含企业业务信息）
+/app-ui*.png
+/app-v2*.png
+/app-tip-*.png
+/grp-*.png
+/jump-*.png
+/link-*.png
+/msg-*.png
+/offline-*.png
+/src-*.png
+/sticky-*.png
+/v2-rail-*.png
+
+# WorkBuddy 内部素材指针文件（指向上面的截图）
+*.miora
+
+# ---- 验证报告：含真实会话标题 / 本机私有资料库绝对路径 ----
+/tools/verify-report.json
+/tools/cdp-report.json
+/tools/cdp-v2-report.json
+
+# ---- 旧版图标备份 ----
+/build/旧版备份-*.icns
+
+# ---- 系统文件 ----
+.DS_Store

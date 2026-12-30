@@ -1,0 +1,60 @@
+{
+  "name": "chatmemo-desktop",
+  "productName": "Chat Memo 导出器",
+  "version": "2.2.1",
+  "description": "Chat Memo 会话浏览器与导出器",
+  "main": "app/main.js",
+  "author": "WorkBuddy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moonlight2012/chat-memo-output.git"
+  },
+  "homepage": "https://github.com/moonlight2012/chat-memo-output#readme",
+  "bugs": {
+    "url": "https://github.com/moonlight2012/chat-memo-output/issues"
+  },
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac --dir",
+    "dist": "electron-builder --mac"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "ai.chatmemo.exporter",
+    "productName": "Chat Memo 导出器",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "app/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "icon": "build/icon.icns",
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ],
+      "darkModeSupport": true
+    },
+    "compression": "maximum"
+  }
+}
